@@ -1,0 +1,56 @@
+ body {
+      font-family: Arial, sans-serif;
+      background: #2c2c2c;
+      color: white;
+      /*display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;*/
+    }
+
+    .player {
+      width: 60%;
+      background: #3b3b3b;
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      margin: auto;
+      padding: 100px;
+      margin-bottom: 80px;
+    }
+
+    .cover {
+      font-size: 60px;
+      margin-bottom: 15px;
+    }
+
+    .progress-container,
+    .volume-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      margin: 0 10px;
+    }
+
+    .controls {
+      display: flex;
+      justify-content: center;
+      margin: 15px 0;
+    }
+
+    .controls button {
+      background: none;
+      border: none;
+      color: white;
+      font-size: 25px;
+      margin: 0 15px;
+      cursor: pointer;
+    }
+
+    .song-info {
+      margin-top: 10px;
+    }
